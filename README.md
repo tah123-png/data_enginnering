@@ -3,6 +3,7 @@
 ``` sql
 
 SELECT *
-FROM orders;
+FROM orders AS o
+WHERE o.id = 10;
 
 ```  
